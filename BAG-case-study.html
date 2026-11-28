@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#0a0a0c"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bag Credit Pros case study &#8226 Gilbert's Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0c;--bg2:#121216;--fg:#fff;--mut:#d3cfc4;--line:rgba(232,178,58,.16);--gold:#e8b23a;--gold2:#f6d684;--on:#14110a;--sh:0 10px 30px rgba(0,0,0,.55);--sh2:0 20px 52px rgba(0,0,0,.7);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{background:#0a0a0c;color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(1200px 700px at 50% -10%,#17140d 0%,transparent 60%),var(--bg);color:var(--fg);font:400 clamp(1rem,.95rem + .25vw,1.125rem)/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{padding-inline:clamp(16px,4vw,56px);max-width:1100px;margin-inline:auto}
+section{padding-block:clamp(44px,9vw,110px)}
+h1,h2,.serif{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.04}
+h2{font-size:clamp(1.9rem,6vw,3.6rem)}
+.eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+.lead{color:#fff;max-width:46rem;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:99px;background:linear-gradient(135deg,#f6d684,#e8b23a 55%,#c98f1c);color:var(--on);font-weight:600;border:1px solid #f6d684;box-shadow:var(--sh);transition:transform .3s,box-shadow .3s;min-height:48px}
+.btn:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+/* header */
+#hd{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 12px) clamp(16px,4vw,56px) 12px;background:rgba(10,10,12,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--gold2);border-bottom:1px solid var(--line)}
+.logo svg{width:58px;height:58px;fill:currentColor;display:block}
+.lt{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;padding:11px 20px;border-radius:99px;background:#17171c;color:var(--gold2);border:1px solid rgba(232,178,58,.4);box-shadow:var(--sh);font-weight:500;min-height:44px;transition:color .4s,box-shadow .3s}
+.lt::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateX(-101%);transition:transform .5s cubic-bezier(.7,0,.2,1);z-index:-1}
+.lt svg{width:0;opacity:0;transform:translateX(-14px);transition:width .4s,margin .4s,opacity .4s,transform .4s;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lt:hover,.lt:focus-visible{color:var(--on);box-shadow:var(--sh2)}.lt:hover::before,.lt:focus-visible::before{transform:none}
+.lt:hover svg,.lt:focus-visible svg{width:16px;margin-left:8px;opacity:1;transform:none}
+.bl{display:inline-flex;flex-direction:column;height:1.5em;line-height:1.5em;overflow:hidden;vertical-align:middle}
+.bl>span{display:block;transition:transform .55s cubic-bezier(.7,0,.2,1)}
+.btn:hover .bl>span,.btn:focus-visible .bl>span,.lt:hover .bl>span,.lt:focus-visible .bl>span,.next:hover .bl>span,.next:focus-visible .bl>span{transform:translateY(-100%)}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#fff;font-size:.95rem;margin-top:calc(env(safe-area-inset-top,0px) + 92px)}
+h1{font-size:clamp(2.1rem,7.4vw,4.8rem);max-width:19ch;margin-top:14px}
+/* red brand banner with light gradient border */
+.ban{margin-top:clamp(28px,6vw,52px);padding:2px;border-radius:24px;background:linear-gradient(130deg,#fff2c9,rgba(246,214,132,.22) 38%,#e8b23a 70%,#fff2c9);box-shadow:0 0 44px rgba(232,178,58,.18),var(--sh2)}
+.ban div{position:relative;overflow:hidden;border-radius:22px;aspect-ratio:16/9;max-height:520px;width:100%;display:grid;place-items:center;background:radial-gradient(120% 90% at 30% 10%,#fbe27a 0%,#e8b23a 48%,#a8740c 100%)}
+.ban div::before{content:"";position:absolute;inset:-40%;background:linear-gradient(100deg,transparent 40%,rgba(255,255,255,.14) 50%,transparent 60%);animation:sh 6s ease-in-out infinite}
+@keyframes sh{0%{transform:translateX(-60%)}100%{transform:translateX(60%)}}
+.ban b{position:relative;font:400 clamp(3.2rem,17vw,11rem)/1 "DM Serif Display",Georgia,serif;color:#14110a;text-align:center;padding-inline:16px;letter-spacing:-.03em;text-shadow:0 4px 18px rgba(255,255,255,.22)}
+/* yellow variant for Bag Credit Pros */
+.ban.bu{margin-top:22px;background:linear-gradient(130deg,#e3ecff,rgba(157,184,255,.25) 38%,#6f93ee 70%,#e3ecff);box-shadow:0 0 44px rgba(111,147,238,.2),var(--sh2)}
+.ban.bu div{aspect-ratio:16/7;background:radial-gradient(120% 90% at 30% 10%,#121c52 0%,#0b1338 45%,#070D2A 100%)}
+.ban.bu b{font-size:clamp(2.2rem,10vw,6rem);color:#fff;text-align:center;padding-inline:16px;text-shadow:0 6px 28px rgba(8,16,60,.45)}
+/* question + answer */
+.qa{margin-top:28px}
+.qa-i{padding-block:28px;border-top:1px solid var(--line)}
+.qa-i:last-child{border-bottom:1px solid var(--line)}
+.qa-i .q{margin-bottom:12px}
+.qa-i h3{font:400 clamp(1.35rem,5vw,1.7rem)/1.2 "DM Serif Display",Georgia,serif;color:#fff}
+.qa-i p{color:var(--mut);font-size:1rem}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin-bottom:8px}
+@media(min-width:860px){
+.qa-i{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start;padding-block:40px}
+.qa-i .q{margin-bottom:0;border-left:3px solid var(--gold);padding-left:20px}
+.qa-i h3{color:var(--gold2)}
+.qa-i p{color:#fff;font-size:1.02rem}
+}
+/* funnel */
+.funnel{margin-top:30px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.fs{width:calc(100% - var(--n)*3.6%);min-width:62%}
+.fs button{width:100%;min-height:56px;display:flex;align-items:center;gap:12px;padding:10px 18px;text-align:left;font:500 .98rem/1.25 "Inter Tight",sans-serif;color:var(--on);border:0;cursor:pointer;border-radius:16px;background:linear-gradient(135deg,#f6d684,#e8b23a 60%,#c98f1c);box-shadow:var(--sh)}
+.fs button .no{flex:none;width:28px;height:28px;border-radius:50%;background:rgba(20,17,10,.92);color:var(--gold2);display:grid;place-items:center;font-size:.8rem;font-weight:600}
+.fs button .pl{margin-left:auto;font-size:1.3rem;transition:transform .3s}
+.fs.open button .pl{transform:rotate(45deg)}
+.fx{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+.fs.open .fx{grid-template-rows:1fr}
+.fx>div{overflow:hidden}
+.fx p{margin-top:8px;padding:14px 16px;border-radius:14px;background:#15151a;border:1px solid var(--line);color:#fff;font-size:.95rem}
+/* results */
+.rs{margin-top:28px;border-radius:24px;padding:clamp(24px,5vw,56px);background:linear-gradient(160deg,#1d2b2e,#0f1214);border:1px solid var(--line);box-shadow:var(--sh2);position:relative;overflow:hidden}
+.rs::before{content:"";position:absolute;right:-18%;top:-40%;width:70%;aspect-ratio:1;border-radius:50%;background:var(--gold);opacity:.14}
+.big{position:relative;font:400 clamp(3.8rem,21vw,10rem)/.9 "DM Serif Display",Georgia,serif;color:var(--gold2)}
+.rs .cap{position:relative;margin-top:12px;font-size:1.1rem}
+.track{position:relative;height:12px;border-radius:99px;background:#26262c;overflow:hidden;margin-top:26px}
+.fill{height:100%;width:35%;border-radius:99px;background:linear-gradient(90deg,#f6d684,#e8b23a);transition:width 1.6s cubic-bezier(.2,.7,.2,1)}.fill.go{width:100%}
+.nums{position:relative;display:flex;justify-content:space-between;margin-top:10px;font:400 1.3rem "DM Serif Display",serif}
+.rsub{position:relative;display:grid;gap:14px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.rt{background:rgba(10,10,12,.45);border:1px solid var(--line);border-radius:18px;padding:20px}
+.rt b{display:block;font:400 clamp(2.4rem,10vw,3.6rem)/1 "DM Serif Display",Georgia,serif;color:var(--gold2)}
+.rt>span{display:block;margin-top:8px;color:#fff}
+.rt.w{grid-column:1/-1}.rt.w>span{margin-top:0}
+.rt .track{margin-top:18px}.rt .nums{font-size:1.15rem}
+@media(min-width:700px){.rsub{grid-template-columns:1fr 1fr}}
+/* next */
+.next{display:block;transition:transform .4s}
+.next:hover{transform:translateY(-4px)}
+.next .serif{font-size:clamp(2rem,7vw,4rem);margin:8px 0}
+.next .btn{margin-top:18px}
+.next:hover .btn,.next:focus-visible .btn{transform:translateY(-3px);box-shadow:var(--sh2)}
+/* footer */
+footer{position:relative;background:linear-gradient(180deg,transparent,#0d0c09 70%);border-top:1px solid var(--line);text-align:center;padding-top:clamp(72px,10vw,130px);overflow:hidden}
+.fbig{font-size:clamp(2.6rem,9vw,7rem);background:linear-gradient(180deg,#fbe7ae,#e8b23a 60%,#b8861a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ft{max-width:30rem;margin:14px auto 28px;color:#fff}
+.cr{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%}.sr{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.so{width:46px;height:46px;border-radius:50%;background:#1b1b20;color:var(--gold2);border:1px solid rgba(232,178,58,.3);display:grid;place-items:center;box-shadow:var(--sh);transition:transform .3s}
+.so:hover{transform:translateY(-3px)}
+.so svg,.cp svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.em{display:flex;align-items:center;gap:10px;width:min(100%,360px);justify-content:space-between;background:#15151a;border:1px solid var(--line);border-radius:99px;padding:5px 8px 5px 6px}
+.em>a{display:flex;align-items:center;gap:10px;min-width:0;color:#fff}.em .so{width:34px;height:34px;box-shadow:none;flex:none}
+.em span{overflow:hidden;text-overflow:ellipsis;font-size:.95rem}
+.cp{width:36px;height:36px;border:0;border-radius:50%;background:none;cursor:pointer;color:var(--fg);display:grid;place-items:center;flex:none}
+.cpy{color:var(--mut);font-size:.85rem;margin-top:36px}
+#horse{position:relative;height:clamp(420px,62vw,640px);margin-top:clamp(8px,2vw,24px);overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 80%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 10%,#000 80%,transparent)}
+#horse canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.fill{transition:none}.ban div::before{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 350 350"><path d="M175.359 140.461V140.461C175.548 140.288 175.516 140.178 175.264 140.132L168.966 138.987C168.713 138.941 168.713 138.895 168.966 138.85L190.596 134.947C192.893 134.532 195.05 134.914 197.065 136.091L205.744 141.163C206.705 141.724 207.102 142.555 206.937 143.655L206.163 148.8C206.125 149.053 205.988 149.129 205.753 149.027L201.845 147.341C200.996 146.974 200.134 146.94 199.259 147.238L192.64 149.487C191.356 149.924 190.586 150.808 190.329 152.139L189.427 156.83C189.171 158.161 189.309 159.451 189.842 160.698L192.305 166.461C192.954 167.981 193.973 168.292 195.361 167.394L201.674 163.309C203.346 162.227 204.797 160.903 206.026 159.336L220.982 140.276C222.564 138.259 224.577 136.863 227.02 136.086L279.971 119.25C282.414 118.473 284.804 117.559 287.142 116.508L331.78 96.427C332.013 96.3216 332.061 96.377 331.923 96.593L322.408 111.49C321.028 113.65 319.371 115.571 317.436 117.252L305.81 127.356C303.875 129.038 301.667 130.201 299.186 130.846L247.524 144.273C247.276 144.338 247.279 144.349 247.532 144.308L289.267 137.572C291.798 137.164 294.299 136.621 296.771 135.944L325.346 128.117C325.593 128.049 325.631 128.11 325.46 128.301L310.931 144.443C309.378 146.169 307.627 147.664 305.678 148.927L298.817 153.377C296.868 154.641 294.737 155.368 292.423 155.557L241.443 159.731C241.187 159.752 241.187 159.763 241.444 159.764L304.168 160.081C304.424 160.082 304.457 160.169 304.268 160.342L294.512 169.247C292.619 170.975 290.511 172.38 288.186 173.461L278.129 178.138C275.805 179.219 273.37 179.615 270.823 179.327L231.501 174.877C231.246 174.848 231.243 174.864 231.492 174.924L282.694 187.25C282.943 187.31 282.98 187.434 282.806 187.622L281.982 188.514C281.765 188.748 281.511 188.928 281.219 189.055L266.954 195.264C265.295 195.986 263.575 196.512 261.796 196.842L255.531 198.003C253.752 198.332 252.02 198.166 250.336 197.503L218.329 184.915C218.09 184.821 218.077 184.846 218.29 184.989L250.04 206.365C250.253 206.508 250.231 206.59 249.976 206.61L231.64 208.023C229.084 208.22 226.771 207.563 224.701 206.051L206.417 192.697C206.21 192.546 206.187 192.569 206.35 192.768L219.328 208.569C219.674 208.99 219.974 209.443 220.227 209.926L221.32 212.012C221.439 212.239 221.373 212.382 221.124 212.441L220.234 212.651C219.983 212.71 219.734 212.7 219.488 212.621L208.611 209.116C206.372 208.395 204.432 207.19 202.793 205.502L192.651 195.059C192.428 194.83 192.183 194.802 191.915 194.975L190.969 195.586C190.7 195.759 190.55 196.005 190.519 196.323L189.939 202.136C189.814 203.389 190.167 204.488 190.997 205.434L208.88 225.822C210.003 227.102 209.853 228.209 208.428 229.143L203.411 232.43C201.986 233.363 200.793 233.127 199.833 231.72L192.519 221.011C192.374 220.799 192.348 220.813 192.439 221.053L198.055 235.76C198.706 237.464 198.22 238.734 196.599 239.569L190.889 242.51C189.268 243.345 188.194 242.89 187.667 241.144L183.442 227.149C183.368 226.904 183.344 226.909 183.37 227.164L184.936 242.568C185.147 244.646 184.467 246.373 182.895 247.749L177.358 252.593C175.786 253.969 174.214 253.969 172.642 252.593L167.105 247.749C165.533 246.373 164.853 244.646 165.064 242.568L166.63 227.164C166.656 226.909 166.632 226.904 166.558 227.149L162.315 241.206C161.8 242.911 160.757 243.345 159.185 242.51L153.648 239.569C152.076 238.734 151.594 237.479 152.202 235.806L157.567 221.055C157.654 220.814 157.626 220.799 157.481 221.011L150.124 231.784C149.193 233.148 148.014 233.412 146.589 232.577L141.572 229.636C140.147 228.801 139.96 227.746 141.011 226.472L161.29 201.881C161.879 201.166 161.929 200.415 161.439 199.628L159.715 196.857C159.225 196.07 158.635 195.985 157.945 196.604L147.641 205.845C145.732 207.556 143.538 208.736 141.059 209.385L128.875 212.575C128.627 212.64 128.578 212.569 128.729 212.361L141.746 194.385C141.897 194.178 141.868 194.149 141.659 194.298L126.204 205.402C124.123 206.897 121.804 207.553 119.247 207.37L99.7059 205.966C99.4499 205.948 99.4279 205.867 99.6399 205.722L128.186 186.274C128.397 186.129 128.385 186.106 128.148 186.203L99.7349 197.819C97.9996 198.528 96.2136 198.694 94.3769 198.315L87.9089 196.982C86.0723 196.603 84.2973 196.033 82.5839 195.27L67.2859 188.458C67.0513 188.354 67.0576 188.267 67.3049 188.198L115.948 174.616C116.195 174.547 116.191 174.528 115.936 174.559L76.8049 179.303C74.6936 179.559 72.6809 179.224 70.7669 178.298L64.0249 175.038C62.1103 174.113 60.3336 172.973 58.6949 171.618L45.4249 160.648C45.2276 160.485 45.2569 160.401 45.5129 160.398L109.52 159.447C109.777 159.443 109.777 159.431 109.521 159.41L57.8429 155.186C55.3549 154.983 53.0633 154.202 50.9679 152.845L43.5879 148.065C41.4926 146.708 39.6116 145.1 37.9449 143.241L24.5419 128.302C24.3706 128.111 24.4086 128.049 24.6559 128.117L52.9309 135.897C55.4029 136.577 57.9033 137.127 60.4319 137.546L103.112 144.627C103.365 144.669 103.367 144.656 103.12 144.589L49.4889 129.921C47.0163 129.245 44.8219 128.056 42.9059 126.353L31.4849 116.208C29.5689 114.505 27.9373 112.564 26.5899 110.383L18.0739 96.596C17.9393 96.378 17.9889 96.3213 18.2229 96.426L65.0089 117.354C67.3489 118.401 69.7409 119.31 72.1849 120.082L123.159 136.174C125.603 136.946 127.606 138.348 129.168 140.38L141.468 156.38C142.659 157.929 144.031 159.297 145.586 160.482L151.059 164.656C152.614 165.841 154.078 165.739 155.451 164.348L163.828 155.867C164.008 155.684 163.978 155.638 163.738 155.728L156.762 158.344C156.522 158.434 156.483 158.38 156.645 158.181L157.825 156.735C158.108 156.388 158.415 156.062 158.745 155.759L175.359 140.461ZM185.8 139.275C189.1 139.175 192.4 139.575 196.2 140.475C194.1 141.875 192.3 142.475 190.5 142.175C188.7 141.875 187.1 140.775 185.8 139.275ZM196.6 144.575C199.5 143.575 203 143.575 204.7 144.775L204.4 146.075C202.6 145.075 199.9 145.175 197.1 145.975L196.6 144.575ZM148.3 165.975C157.4 170.175 168.5 184.175 175.1 196.075C181.5 182.175 187.6 173.375 195.7 166.875C188.5 175.075 182 187.075 175.1 200.875C168.5 187.575 158.7 174.175 148.3 165.975ZM127.3 154.075C136.3 169.975 149.8 177.375 160.7 189.775C167.2 197.275 172.1 206.775 175.1 214.575C178.7 204.875 184 195.975 190.1 189.275C201.9 176.275 213.7 169.175 223.1 154.075C214.8 171.275 201.9 178.775 192.3 191.375C184.4 201.575 179.6 211.775 175.1 221.075C170.2 209.475 165.1 200.375 158.5 191.975C148.4 179.275 135.2 172.475 127.3 154.075Z" fill-rule="evenodd" clip-rule="evenodd"/></symbol></svg>
+
+<header id="hd"><a class="logo" href="index.html#home" aria-label="Gilbert Onyebuchi, home"><svg aria-hidden="true"><use href="#logo"/></svg></a><a class="lt" href="#contact"><span>Let’s Talk</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></header>
+
+<main class="wrap">
+<a class="back" href="index.html#projects">← Go Back</a>
+<h1>Approach Used to Resolve a Growth &amp; Automation Problem.</h1>
+
+<div class="ban rv"><div><b>Bag Credit Pros</b></div></div>
+
+<section>
+<p class="eyebrow rv">The starting point</p>
+<p class="lead rv">The business had manual, disconnected processes across email, SMS, payments, and social media, alongside an under-monetized YouTube channel sitting around 300–400 subscribers. Turning this around meant consolidating operations into one lifecycle system while building a content engine that converts viewers into paying clients.</p>
+</section>
+
+<section style="padding-top:0">
+<p class="eyebrow rv">Step one</p>
+<h2 class="rv">Laying the foundation and infrastructure.</h2>
+<div class="qa">
+<div class="qa-i rv"><div class="q"><h3>When a founder wants to grow their brand on video, how do you turn one recording into omnipresent visibility?</h3></div><p>Alignment with the CEO's vision established YouTube as the primary long-form authority channel. Rather than filming separately for every platform, each long-form YouTube video was systematically atomized into high-frequency short-form clips for Instagram and Facebook, maximizing content velocity and reach without multiplying filming hours.</p></div>
+<div class="qa-i rv"><div class="q"><h3>How do you stop warm leads from sitting unnoticed in post comments and likes?</h3></div><p>Manual outreach slows down conversion. ManyChat automation was deployed across LinkedIn and social channels to trigger instant, personalized DM sequences whenever prospects liked or commented on posts, capturing and qualifying inbound leads automatically around the clock.</p></div>
+<div class="qa-i rv"><div class="q"><h3>What do you do when emails, SMS, leads, and payments are scattered across disconnected tools?</h3></div><p>Customer operations were migrated and structured inside Dispute Fox as a single operational hub. The payment gateway was integrated directly, existing lead lists were imported, filtered, and segmented, automated email and SMS workflows went live, and a custom WordPress inquiry page funneled new prospects straight into the system.</p></div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<p class="eyebrow rv">Step two</p>
+<h2 class="rv">Full-funnel go-to-market execution.</h2>
+<div class="qa">
+<div class="qa-i rv"><div class="q"><span class="tag">Awareness</span><h3>How do you build authority in credit consulting and reach people actively looking for solutions?</h3></div><p>Long-form educational YouTube videos established deep subject-matter trust, while repurposed short-form videos across Instagram and Facebook captured broader discovery traffic and drove new viewers back into the brand ecosystem.</p></div>
+<div class="qa-i rv"><div class="q"><span class="tag">Conversion</span><h3>How do you turn passive social engagement into closed credit repair clients?</h3></div><p>ManyChat keyword and engagement triggers moved prospects seamlessly from public posts into private DM conversations. From there, segmented email and SMS sequences inside Dispute Fox nurtured leads with targeted follow-ups, while an integrated payment gateway and WordPress inquiry funnel removed friction at checkout.</p></div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<p class="eyebrow rv">Step three</p>
+<h2 class="rv">How a lead moves through the funnel.</h2>
+<p class="lead rv">The stages of converting a viewer into a paying client. Tap a stage to open it.</p>
+<div class="funnel rv" id="funnel"></div>
+</section>
+
+<section style="padding-top:0">
+<p class="eyebrow rv">The results</p>
+<h2 class="rv">What the new system delivered.</h2>
+<div class="rs rv">
+<div class="big"><span id="pc">0</span>+</div>
+<p class="cap">Customers closed through the automated funnel.</p>
+<div class="rsub">
+<div class="rt"><b>380+</b><span>active automated messaging subscribers captured via ManyChat</span></div>
+<div class="rt"><b>1,000+</b><span>YouTube subscribers, up from ~350, unlocking channel monetization</span>
+<div class="track"><div class="fill" id="fill"></div></div>
+<div class="nums"><span>~350</span><span>1,000+</span></div></div>
+<div class="rt w"><span>Scalable operations enabling the co-founders to expand their credit business sustainably.</span></div>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<p class="eyebrow rv">Next case study</p>
+<a class="next rv" href="case-study-one-properties.html"><div class="serif">One Properties Limited</div><p>Helping an e-commerce brand make email its most reliable revenue channel.</p>
+<div class="ban bu"><div><b>One Properties Limited</b></div></div>
+<span class="btn">View case study →</span></a>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2 class="fbig serif rv">Gilbert Onyebuchi</h2><p class="ft rv">Let’s talk about your next marketing challenge.</p>
+<div class="cr">
+<div class="em"><a href="mailto:gilbert@tryspark.cc"><span class="so"><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></span><span>gilbert@tryspark.cc</span></a><button class="cp" id="cp" aria-label="Copy email address"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg></button></div>
+<div class="sr">
+<a class="so" href="https://x.com" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+<a class="so" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 3h10a4 4 0 014 4v10a4 4 0 01-4 4H7a4 4 0 01-4-4V7a4 4 0 014-4zM12 8a4 4 0 100 8 4 4 0 000-8zM17.5 6.5v.01"/></svg></a>
+<a class="so" href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M7 10v7M7 7v.01M11 17v-7M11 13a3 3 0 016 0v4"/></svg></a>
+<a class="so" href="https://wa.me/2349032918604" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.65-4.9A9 9 0 1 1 8 19.4zM9 9.5c.4 2.2 2.8 4.6 5.5 5.5l1.3-1.3-2-1-.9.7c-.8-.4-1.6-1.2-2-2l.7-.9-1-2z"/></svg></a>
+</div></div>
+<p class="cpy">© 2026 Gilbert Onyebuchi. All rights reserved.</p></div>
+<div id="horse" aria-hidden="true"></div>
+</footer>
+
+<script>
+const STEPS=[
+['Content discovery','A prospect watches a long-form YouTube episode or a repurposed short-form clip on Instagram, Facebook, or LinkedIn.'],
+['Social engagement trigger','The prospect likes, comments on a post, or clicks through to the WordPress inquiry page.'],
+['Instant DM automation',"ManyChat triggers an immediate direct message flow to qualify the prospect's credit goals."],
+['Lead capture and segmentation','Contact details flow into Dispute Fox, where the lead is tagged and segmented by need.'],
+['Automated email and SMS nurturing','Multi-channel email and SMS sequences deliver educational proof, reminders, and booking prompts.'],
+['Consultation and onboarding','The prospect completes their inquiry and reviews their credit repair roadmap.'],
+['Seamless payment and conversion','The client pays directly through the integrated Dispute Fox payment gateway.'],
+['Active fulfillment and retention','The client enters structured credit dispute management and ongoing lifecycle updates.']];
+const F=document.getElementById('funnel');
+F.innerHTML=STEPS.map((s,i)=>`<div class="fs" style="--n:${i}"><button aria-expanded="false" aria-controls="fx${i}"><span class="no">${i+1}</span>${s[0]}<span class="pl" aria-hidden="true">+</span></button><div class="fx" id="fx${i}"><div><p>${s[1]}</p></div></div></div>`).join('');
+F.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const p=b.parentElement,o=!p.classList.contains('open');p.classList.toggle('open',o);b.setAttribute('aria-expanded',o)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,pc=document.getElementById('pc'),fill=document.getElementById('fill');
+new IntersectionObserver((es,ob)=>{if(!es[0].isIntersecting)return;ob.disconnect();fill.classList.add('go');if(rm){pc.textContent='40';return}const t0=performance.now();(function f(n){const k=Math.min(1,(n-t0)/1800);pc.textContent=Math.round(40*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)},{threshold:.4}).observe(document.querySelector('.rs'));
+function lab(el){const x=el.textContent;el.innerHTML=`<span class="bl"><span>${x}</span><span aria-hidden="true">${x}</span></span>`}
+document.querySelectorAll('.btn').forEach(lab);document.querySelectorAll('.lt>span').forEach(lab);
+const cp=document.getElementById('cp');cp.onclick=async()=>{try{await navigator.clipboard.writeText('gilbert@tryspark.cc')}catch(e){}cp.setAttribute('aria-label','Copied');cp.style.color='#2fb457';setTimeout(()=>{cp.setAttribute('aria-label','Copy email address');cp.style.color=''},1600)};
+
+/* Knight footer animation */
+(() => {
+const box=document.getElementById('horse');
+const canvas=document.createElement('canvas');canvas.setAttribute('aria-hidden','true');box.appendChild(canvas);
+let visible=true;
+new IntersectionObserver(q=>{visible=q[0].isIntersecting}).observe(box);
+const ctx=canvas.getContext('2d');
+const state={marchSpeed:matchMedia('(prefers-reduced-motion: reduce)').matches?0:1.0,windStrength:0.75,cameraZoom:0.84,bannerTheme:'crimson',mood:'overcast',phase:0,groundScroll:0,time:0,lastTimestamp:0,width:0,height:0,dpr:Math.min(window.devicePixelRatio||1,2)};
+const BANNER_THEMES={
+crimson:{primary:'#8f161e',trim:'#e2b857',emblem:'#f7d98c',emblemShadow:'#3d060a',plume:'#a81c26',plumeHighlight:'#e03e4a'},
+obsidian:{primary:'#16191f',trim:'#cbd5e1',emblem:'#f1f5f9',emblemShadow:'#050608',plume:'#262b36',plumeHighlight:'#64748b'},
+royal:{primary:'#143263',trim:'#e5c158',emblem:'#fae084',emblemShadow:'#08152b',plume:'#1d498f',plumeHighlight:'#477ed4'}};
+const MOOD_THEMES={overcast:{skyTop:'#161c24',skyMid:'#2b3542',skyHorizon:'#4e5b6b',fogColor:'rgba(130, 146, 166, 0.22)',hillFar:'#242d38',hillMid:'#1a2129',groundTop:'#23282e',groundBottom:'#111417',steelDark:'#2c343d',steelMid:'#687687',steelLight:'#c2cfde',steelSpec:'#f4f8fc',ambientLight:'rgba(165, 190, 215, 0.14)',particleColor:'rgba(210, 222, 235, 0.45)',sunGlow:'rgba(190, 210, 230, 0.18)'}};
+const bannerTextureCache={};
+function getBannerTexture(themeKey){
+if(bannerTextureCache[themeKey])return bannerTextureCache[themeKey];
+const theme=BANNER_THEMES[themeKey];const texW=1024,texH=640;
+const off=document.createElement('canvas');off.width=texW;off.height=texH;
+const octx=off.getContext('2d');octx.imageSmoothingEnabled=true;octx.imageSmoothingQuality='high';
+octx.fillStyle=theme.primary;octx.fillRect(0,0,texW,texH);
+const sheenGrad=octx.createLinearGradient(0,0,texW,texH);
+sheenGrad.addColorStop(0,'rgba(255, 255, 255, 0.08)');sheenGrad.addColorStop(0.5,'rgba(255, 255, 255, 0.0)');sheenGrad.addColorStop(1,'rgba(0, 0, 0, 0.24)');
+octx.fillStyle=sheenGrad;octx.fillRect(0,0,texW,texH);
+const bt=34;octx.fillStyle=theme.trim;
+octx.fillRect(0,0,texW,bt);octx.fillRect(0,texH-bt,texW,bt);octx.fillRect(0,0,bt,texH);
+octx.strokeStyle='rgba(20, 10, 8, 0.55)';octx.lineWidth=4;
+octx.strokeRect(bt+10,bt+10,texW-bt-22,texH-(bt+10)*2);
+octx.save();octx.translate(texW*0.515,texH*0.51);octx.scale(1.66,1.66);
+function traceEaglePaths(c){
+c.beginPath();c.moveTo(-36,-12);c.quadraticCurveTo(-132,-32,-238,-88);
+c.lineTo(-206,-42);c.lineTo(-144,-22);c.lineTo(-226,-34);c.lineTo(-194,4);c.lineTo(-136,12);
+c.lineTo(-194,16);c.lineTo(-162,46);c.lineTo(-114,42);c.lineTo(-158,54);c.lineTo(-124,76);c.lineTo(-86,62);
+c.lineTo(-114,78);c.lineTo(-82,92);c.lineTo(-42,48);c.quadraticCurveTo(-68,12,-88,-22);c.quadraticCurveTo(-60,4,-36,-12);c.closePath();
+c.moveTo(32,-14);c.quadraticCurveTo(132,-32,238,-88);
+c.lineTo(206,-42);c.lineTo(144,-22);c.lineTo(226,-34);c.lineTo(194,4);c.lineTo(136,12);
+c.lineTo(194,16);c.lineTo(162,46);c.lineTo(114,42);c.lineTo(158,54);c.lineTo(124,76);c.lineTo(86,62);
+c.lineTo(114,78);c.lineTo(82,92);c.lineTo(42,48);c.quadraticCurveTo(68,12,88,-22);c.quadraticCurveTo(60,4,32,-14);c.closePath();
+c.moveTo(-74,-22);c.lineTo(-34,-14);c.lineTo(-18,-28);c.lineTo(-32,-28);c.lineTo(-12,-44);c.lineTo(-22,-45);c.lineTo(0,-56);
+c.lineTo(28,-60);c.lineTo(42,-52);c.quadraticCurveTo(50,-49,47,-38);c.lineTo(42,-41);c.lineTo(44,-37);c.lineTo(31,-39);
+c.quadraticCurveTo(22,-31,26,-15);c.lineTo(74,-22);c.quadraticCurveTo(36,16,0,56);c.quadraticCurveTo(-36,16,-74,-22);c.closePath();
+c.moveTo(-36,52);c.quadraticCurveTo(-16,68,0,82);c.quadraticCurveTo(16,68,36,52);c.lineTo(26,68);
+c.lineTo(54,102);c.lineTo(34,114);c.lineTo(22,96);c.lineTo(30,122);c.lineTo(12,128);c.lineTo(8,104);
+c.lineTo(10,132);c.lineTo(0,140);c.lineTo(-10,132);c.lineTo(-8,104);
+c.lineTo(-12,128);c.lineTo(-30,122);c.lineTo(-22,96);c.lineTo(-34,114);c.lineTo(-54,102);c.lineTo(-26,68);c.closePath();}
+traceEaglePaths(octx);octx.lineJoin='round';octx.lineCap='round';octx.lineWidth=7.5;octx.strokeStyle=theme.emblemShadow;octx.stroke();
+const eg=octx.createLinearGradient(0,-90,0,140);
+eg.addColorStop(0,'#fde68a');eg.addColorStop(0.45,'#f6d365');eg.addColorStop(1,'#eab308');
+octx.fillStyle=eg;octx.fill();
+octx.beginPath();octx.moveTo(15,-51);octx.lineTo(31,-50);octx.lineTo(24,-45);octx.closePath();octx.fillStyle=theme.emblemShadow;octx.fill();
+octx.restore();
+bannerTextureCache[themeKey]=off;return off;}
+const cmc=document.createElement('canvas');cmc.width=16;cmc.height=16;
+const cmCtx=cmc.getContext('2d');cmCtx.fillStyle='#1e2329';cmCtx.fillRect(0,0,16,16);
+cmCtx.strokeStyle='#586370';cmCtx.lineWidth=1.4;
+for(let y=0;y<=16;y+=8){for(let x=0;x<=16;x+=8){cmCtx.beginPath();cmCtx.arc(x+(y%16===0?0:4),y,3.6,0,Math.PI*2);cmCtx.stroke();}}
+const chainmailPattern=ctx.createPattern(cmc,'repeat');
+const ambientParticles=Array.from({length:48},()=>({x:Math.random()*1600,y:Math.random()*900,r:1+Math.random()*2.4,speedX:25+Math.random()*65,speedY:-8+Math.random()*16,phase:Math.random()*Math.PI*2,alpha:0.25+Math.random()*0.65}));
+const footDustPuffs=[];
+const groundDetails=Array.from({length:75},(_,i)=>({worldX:i*42+Math.random()*25,yOffset:4+Math.random()*55,size:2+Math.random()*5,type:Math.random()>0.45?'stone':'grass',tilt:(Math.random()-0.5)*0.5}));
+class ClothGrid{
+constructor(cols,rows,segW,segH,pinMode='left'){
+this.cols=cols;this.rows=rows;this.segW=segW;this.segH=segH;this.pinMode=pinMode;this.points=[];this.constraints=[];
+for(let r=0;r<rows;r++){for(let c=0;c<cols;c++){
+const pinned=(pinMode==='left'&&c===0)||(pinMode==='top'&&r===0);
+this.points.push({x:-c*segW,y:r*segH,oldX:-c*segW,oldY:r*segH,pinned,r,c});}}
+const idx=(c,r)=>r*cols+c;
+for(let r=0;r<rows;r++){for(let c=0;c<cols;c++){
+if(c<cols-1)this.constraints.push({p1:idx(c,r),p2:idx(c+1,r),len:segW,stiffness:0.95});
+if(r<rows-1)this.constraints.push({p1:idx(c,r),p2:idx(c,r+1),len:segH,stiffness:0.95});
+if(c<cols-1&&r<rows-1){const diag=Math.hypot(segW,segH);
+this.constraints.push({p1:idx(c,r),p2:idx(c+1,r+1),len:diag,stiffness:0.45});
+this.constraints.push({p1:idx(c+1,r),p2:idx(c,r+1),len:diag,stiffness:0.45});}}}}
+updatePins(pStart,pEnd){
+const count=this.pinMode==='left'?this.rows:this.cols;
+for(let i=0;i<count;i++){
+const t=count>1?i/(count-1):0;
+const pt=this.pinMode==='left'?this.points[i*this.cols]:this.points[i];
+const nx=pStart.x+(pEnd.x-pStart.x)*t,ny=pStart.y+(pEnd.y-pStart.y)*t;
+pt.x=nx;pt.y=ny;pt.oldX=nx;pt.oldY=ny;}}
+step(dt,time,windStrength,marchSpeed){
+const damping=0.965;const baseWindX=-(195+265*windStrength+85*marchSpeed);
+for(let i=0;i<this.points.length;i++){
+const p=this.points[i];if(p.pinned)continue;
+const vx=(p.x-p.oldX)*damping,vy=(p.y-p.oldY)*damping;
+p.oldX=p.x;p.oldY=p.y;
+const wavePhase=time*(4.8+windStrength*3.5)-p.c*0.42+p.r*0.25;
+const gustX=Math.sin(wavePhase)*45*windStrength;
+const flutterY=(Math.cos(wavePhase*1.15)*95+Math.sin(time*7.2-p.c*0.6)*40)*(0.45+windStrength*0.75);
+p.x+=vx+(baseWindX+gustX)*dt*dt;
+p.y+=vy+(160+flutterY)*dt*dt;}
+for(let iter=0;iter<6;iter++){
+for(let i=0;i<this.constraints.length;i++){
+const con=this.constraints[i],p1=this.points[con.p1],p2=this.points[con.p2];
+const dx=p2.x-p1.x,dy=p2.y-p1.y,dist=Math.hypot(dx,dy)||0.0001;
+const diff=((con.len-dist)/dist)*con.stiffness;
+const ox=dx*diff,oy=dy*diff;
+if(!p1.pinned&&!p2.pinned){p1.x-=ox*0.5;p1.y-=oy*0.5;p2.x+=ox*0.5;p2.y+=oy*0.5;}
+else if(!p1.pinned){p1.x-=ox;p1.y-=oy;}
+else if(!p2.pinned){p2.x+=ox;p2.y+=oy;}}}}}
+const capeCloth=new ClothGrid(7,11,11,14,'top');
+function solveTwoBoneIK(hip,ankle,L1,L2,bendDir=1){
+const dx=ankle.x-hip.x,dy=ankle.y-hip.y;
+const maxReach=(L1+L2)*0.992;
+const dist=Math.min(Math.max(Math.hypot(dx,dy),Math.abs(L1-L2)+1),maxReach);
+const baseAngle=Math.atan2(dy,dx);
+const cosAlpha=Math.max(-1,Math.min(1,(L1*L1+dist*dist-L2*L2)/(2*L1*dist)));
+const alpha=Math.acos(cosAlpha);
+const thighAngle=baseAngle-bendDir*alpha;
+const knee={x:hip.x+Math.cos(thighAngle)*L1,y:hip.y+Math.sin(thighAngle)*L1};
+const shinAngle=Math.atan2(ankle.y-knee.y,ankle.x-knee.x);
+return{knee,thighAngle,shinAngle};}
+function evaluateFootTrajectory(u,strideLength,groundY,ankleHeight){
+const stanceRatio=0.56;let x,y,footAngle,grounded=false;
+if(u<stanceRatio){
+const t=u/stanceRatio;x=(0.5-t)*strideLength;grounded=true;
+if(t<0.14){const ht=t/0.14;footAngle=-0.26*(1-ht);y=groundY-ankleHeight-Math.sin((1-ht)*Math.PI*0.5)*4;}
+else if(t<0.72){footAngle=0;y=groundY-ankleHeight;}
+else{const pt=(t-0.72)/0.28;footAngle=0.48*Math.sin(pt*Math.PI*0.5);y=groundY-ankleHeight-Math.sin(pt*Math.PI*0.5)*14;}
+}else{
+const t=(u-stanceRatio)/(1-stanceRatio);
+const easeX=t-Math.sin(t*Math.PI*2)/(Math.PI*2);
+x=(-0.5+easeX)*strideLength;
+const lift=Math.sin(Math.pow(t,0.85)*Math.PI);
+y=groundY-ankleHeight-lift*36;
+if(t<0.55){footAngle=0.48*(1-t/0.55)+0.15*(t/0.55);}
+else{const dt=(t-0.55)/0.45;footAngle=0.15*(1-dt)-0.26*dt;}}
+return{x,y,footAngle,grounded};}
+function createPlateGradient(ctx,x1,y1,x2,y2,mood){
+const g=ctx.createLinearGradient(x1,y1,x2,y2);
+g.addColorStop(0.0,mood.steelDark);g.addColorStop(0.35,mood.steelMid);g.addColorStop(0.68,mood.steelLight);g.addColorStop(0.84,mood.steelSpec);g.addColorStop(1.0,mood.steelMid);return g;}
+function drawRivet(ctx,x,y,r=1.6){
+ctx.save();ctx.beginPath();ctx.arc(x+0.5,y+0.7,r,0,Math.PI*2);ctx.fillStyle='rgba(0,0,0,0.6)';ctx.fill();
+ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle='#e5dcc5';ctx.fill();ctx.restore();}
+function drawArmoredLeg(ctx,hip,footData,isFront,mood){
+const thighLen=76,shinLen=74;
+const ankle={x:footData.x,y:footData.y};
+const ik=solveTwoBoneIK(hip,ankle,thighLen,shinLen,1);
+ctx.save();
+if(!isFront)ctx.filter='brightness(0.72)';
+ctx.save();ctx.translate(hip.x,hip.y);ctx.rotate(ik.thighAngle);
+ctx.fillStyle=createPlateGradient(ctx,0,-17,0,17,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.6;
+ctx.beginPath();ctx.moveTo(-4,-15);ctx.quadraticCurveTo(thighLen*0.5,-19,thighLen+2,-12);ctx.lineTo(thighLen+2,12);ctx.quadraticCurveTo(thighLen*0.5,16,-4,15);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.strokeStyle=mood.steelSpec;ctx.lineWidth=1.1;ctx.globalAlpha=0.55;ctx.beginPath();ctx.moveTo(8,-8);ctx.lineTo(thighLen-8,-6);ctx.stroke();ctx.globalAlpha=1;
+ctx.strokeStyle='rgba(15, 19, 25, 0.55)';ctx.lineWidth=1.2;
+[0.28,0.52,0.76].forEach(t=>{ctx.beginPath();ctx.moveTo(thighLen*t,-15);ctx.quadraticCurveTo(thighLen*t+4,0,thighLen*t,14);ctx.stroke();drawRivet(ctx,thighLen*t+2,-11,1.3);});
+ctx.restore();
+ctx.save();ctx.translate(ik.knee.x,ik.knee.y);ctx.rotate(ik.shinAngle);
+ctx.fillStyle=createPlateGradient(ctx,0,-13,0,14,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.6;
+ctx.beginPath();ctx.moveTo(-2,-12);ctx.lineTo(shinLen,-9);ctx.lineTo(shinLen,9);ctx.quadraticCurveTo(shinLen*0.45,15,-2,12);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.strokeStyle=mood.steelSpec;ctx.lineWidth=1.3;ctx.globalAlpha=0.7;ctx.beginPath();ctx.moveTo(4,-9.5);ctx.lineTo(shinLen-4,-7.2);ctx.stroke();ctx.globalAlpha=1;
+drawRivet(ctx,22,9,1.5);drawRivet(ctx,50,8,1.5);ctx.restore();
+ctx.save();ctx.translate(ik.knee.x,ik.knee.y);ctx.rotate((ik.thighAngle+ik.shinAngle)*0.5);
+ctx.fillStyle=createPlateGradient(ctx,-10,-14,12,14,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.5;
+ctx.beginPath();ctx.ellipse(-2,2,12,15,0.2,0,Math.PI*2);ctx.fill();ctx.stroke();
+ctx.beginPath();ctx.moveTo(-8,-11);ctx.quadraticCurveTo(14,-12,15,0);ctx.quadraticCurveTo(14,12,-8,11);ctx.closePath();ctx.fill();ctx.stroke();
+drawRivet(ctx,-2,0,1.7);ctx.restore();
+ctx.save();ctx.translate(ankle.x,ankle.y);ctx.rotate(footData.footAngle);
+ctx.fillStyle=createPlateGradient(ctx,-12,-8,34,16,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.5;
+ctx.beginPath();ctx.moveTo(-12,-2);ctx.lineTo(4,-7);ctx.quadraticCurveTo(22,-4,38,11);ctx.quadraticCurveTo(38,16,26,16);ctx.lineTo(-12,16);ctx.quadraticCurveTo(-15,7,-12,-2);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.strokeStyle='rgba(15, 19, 25, 0.65)';ctx.lineWidth=1.2;
+[6,13,20,27].forEach(lx=>{ctx.beginPath();ctx.moveTo(lx,-4+lx*0.22);ctx.quadraticCurveTo(lx+3,7,lx-1,15.5);ctx.stroke();});
+ctx.strokeStyle=mood.steelLight;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-13,8);ctx.lineTo(-21,6);ctx.stroke();drawRivet(ctx,-21,6,2.2);
+ctx.restore();ctx.restore();}
+function drawCapeMesh(ctx,cloth,theme){
+const cols=cloth.cols,rows=cloth.rows,P=cloth.points,qc=cols-1,qr=rows-1,raw=[];
+for(let c=0;c<qc;c++)for(let r=0;r<qr;r++){const p00=P[r*cols+c],p10=P[r*cols+c+1],p11=P[(r+1)*cols+c+1],p01=P[(r+1)*cols+c];
+const slopeX=(p10.y-p00.y)+(p11.y-p01.y),compressX=((p10.x-p00.x)+cloth.segW)/cloth.segW;
+raw[c*qr+r]=Math.max(-0.42,Math.min(0.45,slopeX*0.025+compressX*0.35));}
+/* smooth the lighting across neighbouring tiles so it reads as one soft cloth, not blocks */
+const at=(c,r)=>(c<0||r<0||c>=qc||r>=qr)?null:raw[c*qr+r],shd=[];
+for(let c=0;c<qc;c++)for(let r=0;r<qr;r++){let sum=raw[c*qr+r]*2,w=2;[[c-1,r],[c+1,r],[c,r-1],[c,r+1]].forEach(([a,b])=>{const v=at(a,b);if(v!==null){sum+=v;w++}});shd[c*qr+r]=sum/w;}
+const quad=(c,r)=>{const p00=P[r*cols+c],p10=P[r*cols+c+1],p11=P[(r+1)*cols+c+1],p01=P[(r+1)*cols+c];ctx.beginPath();ctx.moveTo(p00.x,p00.y);ctx.lineTo(p10.x,p10.y);ctx.lineTo(p11.x,p11.y);ctx.lineTo(p01.x,p01.y);ctx.closePath();};
+ctx.save();ctx.lineJoin='round';
+/* pass 1: seamless base colour (fill + hairline stroke closes the anti-aliasing gaps) */
+for(let c=0;c<qc;c++)for(let r=0;r<qr;r++){const col=r===rows-2?theme.trim:theme.primary;quad(c,r);ctx.fillStyle=col;ctx.strokeStyle=col;ctx.lineWidth=1.2;ctx.fill();ctx.stroke();}
+/* pass 2: soft light and shadow */
+for(let c=0;c<qc;c++)for(let r=0;r<qr;r++){const sh=shd[c*qr+r];let col=null;
+if(sh<0)col=`rgba(0, 0, 0, ${Math.min(0.62,-sh*1.25)})`;else if(sh>0.04)col=`rgba(255, 245, 225, ${Math.min(0.32,sh*0.65)})`;
+if(col){quad(c,r);ctx.fillStyle=col;ctx.fill();}}
+ctx.restore();}
+function drawSmoothFlagBanner(ctx,pinTop,pinBottom,poleTilt,themeKey,time,windStrength,marchSpeed){
+const theme=BANNER_THEMES[themeKey]||BANNER_THEMES.crimson;
+const bannerTex=getBannerTexture(themeKey);const texW=bannerTex.width,texH=bannerTex.height;
+const slices=84,bannerLen=248;
+const hoistHeight=Math.hypot(pinBottom.x-pinTop.x,pinBottom.y-pinTop.y);
+const lanceDirX=(pinBottom.x-pinTop.x)/hoistHeight,lanceDirY=(pinBottom.y-pinTop.y)/hoistHeight;
+const outDirX=-lanceDirY,outDirY=lanceDirX;
+const waveSpeed=4.2+windStrength*2.8+marchSpeed*1.1;
+const maxAmp=7.5+windStrength*9.5;
+const droopTotal=Math.max(4,(1.35-windStrength)*16);
+const spine=new Array(slices+1);
+for(let i=0;i<=slices;i++){
+const s=i/slices;const envelope=Math.pow(s,1.28);
+const phase1=time*waveSpeed-s*5.2,phase2=time*(waveSpeed*1.65)-s*8.4;
+const waveY=(Math.sin(phase1)*0.78+Math.sin(phase2)*0.22)*maxAmp*envelope;
+const foreshorten=1-0.032*envelope*(0.5+0.5*Math.cos(phase1));
+const distOut=s*bannerLen*foreshorten;
+const droopY=droopTotal*s*s;
+const heightScale=1+Math.sin(phase1+0.6)*0.025*envelope;
+const curH=hoistHeight*heightScale;
+const centerOffset=(hoistHeight-curH)*0.5;
+const topX=pinTop.x+outDirX*distOut+lanceDirX*(centerOffset+droopY+waveY);
+const topY=pinTop.y+outDirY*distOut+lanceDirY*(centerOffset+droopY+waveY);
+const botX=topX+lanceDirX*curH,botY=topY+lanceDirY*curH;
+const dWave=(Math.cos(phase1)*0.78+Math.cos(phase2)*0.35)*envelope;
+spine[i]={topX,topY,botX,botY,dWave};}
+ctx.save();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+for(let i=slices-1;i>=0;i--){
+const cur=spine[i],next=spine[i+1];
+const uRight=1-i/slices,uLeft=1-(i+1)/slices;
+const sx=Math.max(0,uLeft*texW-0.6);
+const sw=Math.min(texW-sx,(uRight-uLeft)*texW+1.2);
+const dx=cur.topX-next.topX,dy=cur.topY-next.topY;
+const hx=next.botX-next.topX,hy=next.botY-next.topY;
+const stripLen=Math.hypot(dx,dy)||1;const padScale=(stripLen+0.75)/stripLen;
+ctx.save();
+ctx.transform((dx*padScale)/sw,(dy*padScale)/sw,hx/texH,hy/texH,next.topX,next.topY);
+ctx.drawImage(bannerTex,sx,0,sw,texH,0,0,sw,texH);
+const lightVal=(cur.dWave+next.dWave)*0.5;
+if(lightVal<-0.02){ctx.fillStyle=`rgba(0, 0, 0, ${Math.min(0.36,-lightVal*0.34)})`;ctx.fillRect(0,0,sw,texH);}
+else if(lightVal>0.02){ctx.fillStyle=`rgba(255, 248, 225, ${Math.min(0.22,lightVal*0.22)})`;ctx.fillRect(0,0,sw,texH);}
+ctx.restore();}
+ctx.strokeStyle=theme.trim;ctx.lineWidth=2.2;
+[0.06,0.35,0.65,0.94].forEach(t=>{
+const cx=pinTop.x+(pinBottom.x-pinTop.x)*t,cy=pinTop.y+(pinBottom.y-pinTop.y)*t;
+ctx.beginPath();ctx.moveTo(cx-lanceDirY*3.5,cy+lanceDirX*3.5);ctx.lineTo(cx+lanceDirY*3.5,cy-lanceDirX*3.5);ctx.stroke();});
+ctx.restore();}
+function drawUpperBodyAndArms(ctx,hip,stridePhase,mood,theme,lanceTop,lanceBottom){
+const doubleFreq=stridePhase*2;
+const torsoBob=Math.sin(doubleFreq-0.6)*5.5;
+const torsoLean=0.085+Math.sin(doubleFreq)*0.022;
+const shoulderSwayX=Math.cos(stridePhase)*3.5;
+const pelvis={x:hip.x,y:hip.y+torsoBob*0.5};
+const shoulder={x:pelvis.x+Math.sin(torsoLean)*78+shoulderSwayX,y:pelvis.y-Math.cos(torsoLean)*78+torsoBob*0.5};
+const rearShoulder={x:shoulder.x+8,y:shoulder.y+6};
+const rearHand={x:(lanceTop.x*0.34+lanceBottom.x*0.66),y:(lanceTop.y*0.34+lanceBottom.y*0.66)};
+const rearArmIK=solveTwoBoneIK(rearShoulder,rearHand,44,42,-1);
+ctx.save();ctx.filter='brightness(0.76)';ctx.strokeStyle='#14181f';ctx.lineWidth=15;ctx.lineCap='round';
+ctx.beginPath();ctx.moveTo(rearShoulder.x,rearShoulder.y);ctx.lineTo(rearArmIK.knee.x,rearArmIK.knee.y);ctx.lineTo(rearHand.x,rearHand.y);ctx.stroke();
+ctx.strokeStyle=mood.steelMid;ctx.lineWidth=11.5;ctx.stroke();ctx.restore();
+drawCapeMesh(ctx,capeCloth,theme);
+ctx.save();ctx.translate(pelvis.x,pelvis.y);ctx.rotate(torsoLean);
+ctx.fillStyle=chainmailPattern;ctx.strokeStyle='#12151a';ctx.lineWidth=1.5;
+ctx.beginPath();ctx.moveTo(-24,-10);ctx.lineTo(24,-10);ctx.lineTo(29,28);ctx.lineTo(-27,28);ctx.closePath();ctx.fill();ctx.stroke();
+const surcoatSway=Math.sin(stridePhase)*4;
+ctx.fillStyle=theme.primary;
+ctx.beginPath();ctx.moveTo(-22,-16);ctx.lineTo(22,-16);ctx.quadraticCurveTo(28+surcoatSway,12,24+surcoatSway,34);ctx.lineTo(2,32);ctx.lineTo(0,12);ctx.lineTo(-3,33);ctx.lineTo(-26-surcoatSway*0.5,34);ctx.closePath();ctx.fill();
+ctx.strokeStyle=theme.trim;ctx.lineWidth=1.8;ctx.stroke();
+ctx.fillStyle=createPlateGradient(ctx,-26,-78,28,-12,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.8;
+ctx.beginPath();ctx.moveTo(-22,-76);ctx.quadraticCurveTo(0,-82,22,-74);ctx.quadraticCurveTo(32,-52,22,-24);ctx.lineTo(18,-10);ctx.lineTo(-18,-10);ctx.quadraticCurveTo(-28,-42,-22,-76);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.strokeStyle=mood.steelSpec;ctx.lineWidth=1.6;ctx.globalAlpha=0.75;
+ctx.beginPath();ctx.moveTo(8,-74);ctx.quadraticCurveTo(17,-48,8,-14);ctx.stroke();ctx.globalAlpha=1;
+ctx.strokeStyle='rgba(15, 19, 25, 0.7)';ctx.lineWidth=1.4;
+[-22,-16].forEach(fy=>{ctx.beginPath();ctx.moveTo(-20,fy);ctx.quadraticCurveTo(2,fy+4,20,fy);ctx.stroke();});
+ctx.fillStyle='#2b1b12';ctx.strokeStyle='#120b07';ctx.lineWidth=1.4;
+ctx.beginPath();ctx.moveTo(-21,-13);ctx.lineTo(20,-8);ctx.lineTo(19,-1);ctx.lineTo(-22,-6);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.strokeStyle='#e2b857';ctx.lineWidth=2;ctx.strokeRect(4,-10,7,7);
+const tassetBounce=Math.sin(doubleFreq-1.1)*0.08;
+ctx.save();ctx.translate(2,-4);ctx.rotate(tassetBounce);
+ctx.fillStyle=createPlateGradient(ctx,-14,0,14,26,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.5;
+ctx.beginPath();ctx.moveTo(-12,0);ctx.lineTo(12,2);ctx.lineTo(10,24);ctx.lineTo(0,28);ctx.lineTo(-10,23);ctx.closePath();ctx.fill();ctx.stroke();
+drawRivet(ctx,-8,4,1.4);drawRivet(ctx,8,5,1.4);ctx.restore();
+const swordSwing=0.42+Math.sin(stridePhase+0.8)*0.07;
+ctx.save();ctx.translate(-8,-4);ctx.rotate(swordSwing);
+ctx.fillStyle='#261710';ctx.strokeStyle='#0f0906';ctx.lineWidth=1.4;
+ctx.beginPath();ctx.moveTo(-4,0);ctx.lineTo(4,0);ctx.lineTo(2.5,96);ctx.lineTo(0,102);ctx.lineTo(-2.5,96);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.fillStyle='#d4a847';ctx.fillRect(-4.2,0,8.4,7);ctx.fillRect(-3.5,34,7,5);
+ctx.beginPath();ctx.moveTo(-2.6,86);ctx.lineTo(2.6,86);ctx.lineTo(0,102);ctx.closePath();ctx.fill();
+ctx.fillStyle=mood.steelLight;ctx.strokeStyle='#14181f';ctx.fillRect(-16,-4,32,4.5);ctx.strokeRect(-16,-4,32,4.5);
+ctx.fillStyle='#3b1d14';ctx.fillRect(-3,-22,6,18);
+ctx.fillStyle='#e2b857';ctx.beginPath();ctx.arc(0,-25,5.5,0,Math.PI*2);ctx.fill();ctx.stroke();
+ctx.restore();ctx.restore();
+const headBob=Math.sin(doubleFreq-1.0)*2.2;
+const headX=shoulder.x+5,headY=shoulder.y-16+headBob;
+ctx.save();ctx.translate(headX,headY);ctx.rotate(torsoLean*0.45);
+const plumeWave1=Math.sin(state.time*(6+state.windStrength*3))*(7+state.windStrength*8);
+const plumeWave2=Math.cos(state.time*(5.2+state.windStrength*2.5))*(9+state.windStrength*10);
+ctx.save();ctx.fillStyle=theme.plume;ctx.strokeStyle='#14181f';ctx.lineWidth=1.4;
+ctx.beginPath();ctx.moveTo(-6,-34);
+ctx.bezierCurveTo(-28,-52+plumeWave1*0.4,-58,-36+plumeWave1,-76,-12+plumeWave2);
+ctx.bezierCurveTo(-56,-14+plumeWave2*0.7,-34,-22+plumeWave1*0.5,-10,-24);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.strokeStyle=theme.plumeHighlight;ctx.lineWidth=1.3;ctx.globalAlpha=0.65;
+ctx.beginPath();ctx.moveTo(-10,-31);ctx.bezierCurveTo(-32,-43+plumeWave1*0.4,-55,-30+plumeWave1,-70,-14+plumeWave2);ctx.stroke();
+ctx.globalAlpha=1;ctx.restore();
+ctx.fillStyle=chainmailPattern;ctx.strokeStyle='#14181f';ctx.lineWidth=1.5;
+ctx.beginPath();ctx.moveTo(-16,4);ctx.lineTo(15,4);ctx.lineTo(20,18);ctx.lineTo(-20,18);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.fillStyle=createPlateGradient(ctx,-18,-36,22,6,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.7;
+ctx.beginPath();ctx.arc(0,-16,19,Math.PI*0.85,Math.PI*2.15);ctx.lineTo(16,6);ctx.lineTo(-16,6);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.beginPath();ctx.moveTo(-14,-28);ctx.quadraticCurveTo(0,-41,14,-27);ctx.quadraticCurveTo(0,-33,-14,-28);ctx.fillStyle=mood.steelSpec;ctx.fill();ctx.stroke();
+ctx.fillStyle=createPlateGradient(ctx,-4,-22,28,6,mood);
+ctx.beginPath();ctx.moveTo(-2,-21);ctx.lineTo(24,-13);ctx.lineTo(27,-8);ctx.lineTo(18,5);ctx.lineTo(-3,5);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.fillStyle='#090b0e';
+ctx.beginPath();ctx.moveTo(4,-15.5);ctx.lineTo(23,-11.5);ctx.lineTo(22,-9.2);ctx.lineTo(4,-13);ctx.closePath();ctx.fill();
+ctx.strokeStyle=mood.steelSpec;ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(5,-16.5);ctx.lineTo(23.5,-12.5);ctx.stroke();
+ctx.fillStyle='#11151c';
+[[8,-5],[13,-4.5],[18,-4],[7,-1],[12,-0.5],[17,0]].forEach(([bx,by])=>{ctx.beginPath();ctx.arc(bx,by,1.1,0,Math.PI*2);ctx.fill();});
+drawRivet(ctx,-2,-13,2.2);ctx.restore();
+ctx.save();
+const shaftGrad=ctx.createLinearGradient(lanceBottom.x-4,lanceBottom.y,lanceTop.x+4,lanceTop.y);
+shaftGrad.addColorStop(0,'#362112');shaftGrad.addColorStop(0.5,'#6b4426');shaftGrad.addColorStop(1,'#4a2e18');
+ctx.strokeStyle='#140c06';ctx.lineWidth=8.5;ctx.lineCap='round';
+ctx.beginPath();ctx.moveTo(lanceBottom.x,lanceBottom.y);ctx.lineTo(lanceTop.x,lanceTop.y);ctx.stroke();
+ctx.strokeStyle=shaftGrad;ctx.lineWidth=6;ctx.stroke();
+ctx.strokeStyle='rgba(255, 220, 180, 0.25)';ctx.lineWidth=1.4;
+ctx.beginPath();ctx.moveTo(lanceBottom.x+1.5,lanceBottom.y);ctx.lineTo(lanceTop.x+1.5,lanceTop.y);ctx.stroke();
+const lanceAngle=Math.atan2(lanceTop.y-lanceBottom.y,lanceTop.x-lanceBottom.x);
+ctx.save();ctx.translate(lanceBottom.x,lanceBottom.y);ctx.rotate(lanceAngle);
+ctx.fillStyle=mood.steelMid;ctx.strokeStyle='#14181f';ctx.lineWidth=1.3;
+ctx.beginPath();ctx.moveTo(0,-4);ctx.lineTo(-16,0);ctx.lineTo(0,4);ctx.closePath();ctx.fill();ctx.stroke();ctx.restore();
+ctx.save();ctx.translate(lanceTop.x,lanceTop.y);ctx.rotate(lanceAngle);
+ctx.fillStyle='#e2b857';ctx.strokeStyle='#14181f';ctx.lineWidth=1.3;
+ctx.fillRect(-6,-5.5,10,11);ctx.strokeRect(-6,-5.5,10,11);
+ctx.fillStyle=createPlateGradient(ctx,4,-8,34,8,mood);
+ctx.beginPath();ctx.moveTo(4,-3);ctx.quadraticCurveTo(14,-10,36,0);ctx.quadraticCurveTo(14,10,4,3);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.restore();ctx.restore();
+const frontShoulder={x:shoulder.x-4,y:shoulder.y+4};
+const frontHand={x:(lanceTop.x*0.48+lanceBottom.x*0.52),y:(lanceTop.y*0.48+lanceBottom.y*0.52)};
+const frontArmIK=solveTwoBoneIK(frontShoulder,frontHand,45,43,-1);
+ctx.save();ctx.translate(frontShoulder.x,frontShoulder.y);ctx.rotate(frontArmIK.thighAngle);
+ctx.fillStyle=createPlateGradient(ctx,0,-11,0,11,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.5;
+ctx.beginPath();ctx.roundRect(0,-10,44,20,6);ctx.fill();ctx.stroke();ctx.restore();
+ctx.save();ctx.translate(frontArmIK.knee.x,frontArmIK.knee.y);ctx.rotate(frontArmIK.shinAngle);
+ctx.fillStyle=createPlateGradient(ctx,0,-10,0,10,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.5;
+ctx.beginPath();ctx.moveTo(0,-10);ctx.lineTo(42,-7.5);ctx.lineTo(42,7.5);ctx.lineTo(0,10);ctx.closePath();ctx.fill();ctx.stroke();ctx.restore();
+ctx.save();ctx.translate(frontArmIK.knee.x,frontArmIK.knee.y);ctx.rotate((frontArmIK.thighAngle+frontArmIK.shinAngle)*0.5);
+ctx.fillStyle=createPlateGradient(ctx,-10,-10,10,10,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.5;
+ctx.beginPath();ctx.arc(0,0,10.5,0,Math.PI*2);ctx.fill();ctx.stroke();drawRivet(ctx,0,0,1.6);ctx.restore();
+ctx.save();ctx.translate(frontHand.x,frontHand.y);ctx.rotate(frontArmIK.shinAngle);
+ctx.fillStyle=createPlateGradient(ctx,-8,-9,12,9,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.5;
+ctx.beginPath();ctx.roundRect(-7,-8.5,17,17,5);ctx.fill();ctx.stroke();
+drawRivet(ctx,2,-5,1.3);drawRivet(ctx,2,0,1.3);drawRivet(ctx,2,5,1.3);ctx.restore();
+ctx.save();ctx.translate(frontShoulder.x,frontShoulder.y-2);ctx.rotate(torsoLean*0.6+Math.sin(stridePhase)*0.04);
+for(let lame=2;lame>=0;lame--){
+const offsetY=lame*8,widthScale=1-lame*0.08;
+ctx.fillStyle=createPlateGradient(ctx,-20,offsetY-12,22,offsetY+14,mood);ctx.strokeStyle='#14181f';ctx.lineWidth=1.6;
+ctx.beginPath();ctx.moveTo(-21*widthScale,offsetY+6);ctx.quadraticCurveTo(-22*widthScale,offsetY-14,0,offsetY-15);
+ctx.quadraticCurveTo(22*widthScale,offsetY-14,21*widthScale,offsetY+6);ctx.quadraticCurveTo(0,offsetY+11,-21*widthScale,offsetY+6);ctx.closePath();ctx.fill();ctx.stroke();
+drawRivet(ctx,-14*widthScale,offsetY+2,1.4);drawRivet(ctx,14*widthScale,offsetY+2,1.4);}
+ctx.fillStyle=mood.steelLight;ctx.strokeStyle='#14181f';ctx.lineWidth=1.5;
+ctx.beginPath();ctx.moveTo(-12,-13);ctx.quadraticCurveTo(-4,-22,8,-14);ctx.closePath();ctx.fill();ctx.stroke();
+ctx.restore();}
+function drawEnvironment(ctx,w,h,groundY,mood){
+const drawHillLayer=(pf,baseY,amp,f1,f2,color)=>{
+ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(0,groundY);
+const scroll=state.groundScroll*pf;
+for(let x=0;x<=w+24;x+=24){const wx=x+scroll;const y=baseY-Math.sin(wx*f1)*amp-Math.cos(wx*f2+1.2)*(amp*0.45);ctx.lineTo(x,y);}
+ctx.lineTo(w,groundY);ctx.closePath();ctx.fill();};
+drawHillLayer(0.06,groundY-68,34,0.0022,0.0055,mood.hillFar);
+drawHillLayer(0.16,groundY-34,22,0.0038,0.009,mood.hillMid);
+const mistGrad=ctx.createLinearGradient(0,groundY-95,0,groundY+12);
+mistGrad.addColorStop(0,'rgba(0,0,0,0)');mistGrad.addColorStop(0.7,mood.fogColor);mistGrad.addColorStop(1,'rgba(0,0,0,0)');
+ctx.fillStyle=mistGrad;ctx.fillRect(0,groundY-95,w,110);
+const groundGrad=ctx.createLinearGradient(0,groundY,0,h);
+groundGrad.addColorStop(0,mood.groundTop);groundGrad.addColorStop(1,mood.groundBottom);
+ctx.fillStyle=groundGrad;ctx.fillRect(0,groundY,w,h-groundY);
+ctx.strokeStyle='rgba(255, 255, 255, 0.08)';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(0,groundY);ctx.lineTo(w,groundY);ctx.stroke();
+const span=Math.max(w+200,1800);
+for(let i=0;i<groundDetails.length;i++){
+const d=groundDetails[i];const depthFactor=1+(d.yOffset/120)*0.35;
+const screenX=(((d.worldX-state.groundScroll*depthFactor)%span)+span)%span-100;
+const screenY=groundY+d.yOffset;if(screenY>h)continue;
+if(d.type==='stone'){
+ctx.fillStyle='rgba(0, 0, 0, 0.42)';ctx.beginPath();ctx.ellipse(screenX,screenY,d.size*1.3,d.size*0.55,0,0,Math.PI*2);ctx.fill();
+ctx.fillStyle='rgba(255, 255, 255, 0.06)';ctx.beginPath();ctx.ellipse(screenX,screenY-1,d.size*1.1,d.size*0.4,0,Math.PI,Math.PI*2);ctx.fill();
+}else{
+const bend=-d.size*(0.6+state.windStrength*0.9)+Math.sin(state.time*5+i)*2;
+ctx.strokeStyle='rgba(255, 255, 255, 0.09)';ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(screenX,screenY);
+ctx.quadraticCurveTo(screenX+bend*0.5,screenY-d.size*1.1,screenX+bend,screenY-d.size*1.8);ctx.stroke();}}}
+function updateAndDrawParticles(ctx,dt,w,h,groundY,mood,knightScreenX,cameraScale){
+for(let i=0;i<ambientParticles.length;i++){
+const p=ambientParticles[i];
+p.x-=(p.speedX*(0.4+state.windStrength)+60*state.marchSpeed)*dt;
+p.y+=(p.speedY+Math.sin(state.time*2+p.phase)*10)*dt;
+if(p.x<-20){p.x=w+20;p.y=Math.random()*(groundY+40);}
+if(p.y<0)p.y=groundY;if(p.y>h)p.y=10;
+ctx.fillStyle=mood.particleColor;ctx.globalAlpha=p.alpha*(0.6+0.4*Math.sin(state.time*3+p.phase));
+ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();}
+ctx.globalAlpha=1;
+for(let i=footDustPuffs.length-1;i>=0;i--){
+const puff=footDustPuffs[i];puff.age+=dt;
+if(puff.age>=puff.life){footDustPuffs.splice(i,1);continue;}
+const progress=puff.age/puff.life;
+puff.worldX+=puff.vx*dt;puff.y+=puff.vy*dt;puff.r+=16*dt;
+const sx=knightScreenX+(puff.worldX-state.groundScroll)*cameraScale;
+const alpha=(1-progress)*0.28;
+ctx.fillStyle=mood.fogColor.replace(/[\d.]+\)$/,`${alpha})`);
+ctx.beginPath();ctx.arc(sx,puff.y,puff.r*cameraScale,0,Math.PI*2);ctx.fill();}}
+let prevFrontGrounded=false,prevBackGrounded=false;
+function puff(foot,groundY){for(let k=0;k<4;k++){footDustPuffs.push({worldX:state.groundScroll+foot.x+12,y:groundY-2,vx:-25-Math.random()*45,vy:-8-Math.random()*14,r:5+Math.random()*5,age:0,life:0.55+Math.random()*0.25});}}
+function render(timestamp){
+if(!visible){state.lastTimestamp=0;requestAnimationFrame(render);return;}
+if(!state.lastTimestamp)state.lastTimestamp=timestamp;
+const rawDt=(timestamp-state.lastTimestamp)/1000;state.lastTimestamp=timestamp;
+const dt=Math.min(rawDt,0.033);state.time+=dt;
+const w=state.width,h=state.height;
+const mood=MOOD_THEMES[state.mood],theme=BANNER_THEMES[state.bannerTheme];
+const baseScale=Math.min(w/760,h/560);
+const cameraScale=Math.max(0.62,Math.min(1.55,baseScale*state.cameraZoom));
+const groundY=Math.round(h*0.80);
+const knightScreenX=w*(w<640?0.58:0.56);
+const strideLength=128,stanceRatio=0.56;
+const cycleFreq=0.88*state.marchSpeed;
+state.phase=(state.phase+cycleFreq*dt)%1.0;
+const strideAngle=state.phase*Math.PI*2;
+state.groundScroll+=(strideLength/stanceRatio)*cycleFreq*dt;
+const frontFoot=evaluateFootTrajectory(state.phase,strideLength,0,16);
+const backFoot=evaluateFootTrajectory((state.phase+0.5)%1.0,strideLength,0,16);
+if(frontFoot.grounded&&!prevFrontGrounded)puff(frontFoot,groundY);
+if(backFoot.grounded&&!prevBackGrounded)puff(backFoot,groundY);
+prevFrontGrounded=frontFoot.grounded;prevBackGrounded=backFoot.grounded;
+const hipVerticalBob=Math.sin(strideAngle*2-0.35)*6.5;
+const hipHorizontalSway=Math.cos(strideAngle)*4;
+const hip={x:hipHorizontalSway,y:-154+hipVerticalBob};
+const poleTilt=0.14+Math.sin(strideAngle)*0.025;
+const polePivot={x:hip.x+28,y:hip.y-45};
+const lanceBottom={x:polePivot.x-Math.sin(poleTilt)*118,y:polePivot.y+Math.cos(poleTilt)*118};
+const lanceTop={x:polePivot.x+Math.sin(poleTilt)*238,y:polePivot.y-Math.cos(poleTilt)*238};
+const bannerPinTop={x:lanceTop.x-Math.sin(poleTilt)*16,y:lanceTop.y+Math.cos(poleTilt)*16};
+const bannerPinBottom={x:lanceTop.x-Math.sin(poleTilt)*146,y:lanceTop.y+Math.cos(poleTilt)*146};
+const capePinLeft={x:hip.x-18,y:hip.y-74+hipVerticalBob*0.4};
+const capePinRight={x:hip.x+8,y:hip.y-72+hipVerticalBob*0.4};
+capeCloth.updatePins(capePinLeft,capePinRight);
+capeCloth.step(dt,state.time+1.3,state.windStrength*0.82,state.marchSpeed);
+ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,canvas.width,canvas.height);ctx.scale(state.dpr,state.dpr);
+drawEnvironment(ctx,w,h,groundY,mood);
+ctx.save();ctx.translate(knightScreenX,groundY);ctx.scale(cameraScale,cameraScale);
+const shadowWidth=76+Math.abs(frontFoot.x-backFoot.x)*0.42;
+const shadowCenterX=(frontFoot.x+backFoot.x)*0.35+8;
+const shadowGrad=ctx.createRadialGradient(shadowCenterX,2,4,shadowCenterX,2,shadowWidth);
+shadowGrad.addColorStop(0,'rgba(0, 0, 0, 0.72)');shadowGrad.addColorStop(0.65,'rgba(0, 0, 0, 0.32)');shadowGrad.addColorStop(1,'rgba(0, 0, 0, 0)');
+ctx.fillStyle=shadowGrad;ctx.beginPath();ctx.ellipse(shadowCenterX,2,shadowWidth,13,0,0,Math.PI*2);ctx.fill();
+drawSmoothFlagBanner(ctx,bannerPinTop,bannerPinBottom,poleTilt,state.bannerTheme,state.time,state.windStrength,state.marchSpeed);
+drawArmoredLeg(ctx,{x:hip.x+4,y:hip.y},backFoot,false,mood);
+drawUpperBodyAndArms(ctx,hip,strideAngle,mood,theme,lanceTop,lanceBottom);
+drawArmoredLeg(ctx,{x:hip.x-3,y:hip.y},frontFoot,true,mood);
+ctx.globalCompositeOperation='screen';
+const rimGrad=ctx.createRadialGradient(60,-140,20,20,-130,220);
+rimGrad.addColorStop(0,mood.ambientLight);rimGrad.addColorStop(1,'rgba(0,0,0,0)');
+ctx.fillStyle=rimGrad;ctx.fillRect(-700,-700,1400,760);ctx.globalCompositeOperation='source-over';
+ctx.restore();
+updateAndDrawParticles(ctx,dt,w,h,groundY,mood,knightScreenX,cameraScale);
+ctx.restore();
+requestAnimationFrame(render);}
+function handleResize(){
+state.width=box.clientWidth||window.innerWidth;state.height=box.clientHeight||480;
+state.dpr=Math.min(window.devicePixelRatio||1,2);
+canvas.width=Math.floor(state.width*state.dpr);canvas.height=Math.floor(state.height*state.dpr);}
+addEventListener('resize',handleResize);
+if(window.ResizeObserver)new ResizeObserver(handleResize).observe(box);
+handleResize();requestAnimationFrame(render);
+})();
+</script>
+</body>
+</html>
